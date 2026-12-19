@@ -84,17 +84,7 @@ Status     : Work in progress...
 
 ---
 
-## 05. Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=chandani-gitkeep&bg_color=0d1117&color=c4b5fd&line=8b5cf6&point=ffffff&area=true&hide_border=true" width="100%"/>
-
-</div>
-
----
-
-<h2 align="center">🐍 My Contribution Journey</h2>
+## 05. Contribution Journey
 
 <div align="center">
 
@@ -107,8 +97,11 @@ Status     : Work in progress...
     src="https://raw.githubusercontent.com/chandani-gitkeep/chandani-gitkeep/output/github-snake.svg"/>
 </picture>
 
+<i>Every contribution counts. Every commit matters.</i>
+
 </div>
 
+---
 ## 06. My Contribution Snake
 
 <div align="center">
