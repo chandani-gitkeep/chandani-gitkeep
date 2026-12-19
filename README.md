@@ -84,20 +84,41 @@ Status     : Work in progress...
 
 ---
 
-## 05. Contribution Journey
+<h2 align="center">Problem Solving Journey</h2>
+
+<p align="center">
+  <i>Think. Code. Debug. Repeat.</i>
+</p>
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)"
-    srcset="https://raw.githubusercontent.com/chandani-gitkeep/chandani-gitkeep/output/github-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)"
-    srcset="https://raw.githubusercontent.com/chandani-gitkeep/chandani-gitkeep/output/github-snake.svg"/>
-  <img alt="Contribution Snake"
-    src="https://raw.githubusercontent.com/chandani-gitkeep/chandani-gitkeep/output/github-snake.svg"/>
-</picture>
+<a href="https://leetcode.com/u/chandanitech25/">
+  <img src="https://leetcard.jacoblin.cool/chandanitech25?theme=dark&font=Fira%20Code&ext=heatmap" width="75%" alt="LeetCode Statistics"/>
+</a>
 
-<i>Every contribution counts. Every commit matters.</i>
+<br/><br/>
+
+<a href="https://www.geeksforgeeks.org/profile/chandanigff6">
+  <img src="https://gfgstatscard.vercel.app/chandanigff6" width="75%" alt="GeeksforGeeks Statistics"/>
+</a>
+
+<br/><br/>
+
+<a href="https://leetcode.com/u/chandanitech25/">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+</a>
+
+<a href="https://www.geeksforgeeks.org/profile/chandanigff6">
+  <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+</a>
+
+<a href="https://www.hackerrank.com/profile/chandani_tech25">
+  <img src="https://img.shields.io/badge/HackerRank-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black"/>
+</a>
+
+<br/><br/>
+
+<i>Every problem solved is a new version of me.</i>
 
 </div>
 
